@@ -1,7 +1,7 @@
 # ¡Hola! Soy Alejandra Velasco 👋
 
 ### 👩‍💻 Estudiante de Desarrollo de Software
-Actualmente estudio en el **Instituto Tecnológico Superior San Antonio (TESA)**. Me gusta el desarrollo de software, el diseño ya la usabilidad de los programas.
+Actualmente estudio en el **Instituto Tecnológico Superior San Antonio (TESA)**. Me gusta el desarrollo de software, el diseño y la usabilidad de los programas.
 
 ---
 

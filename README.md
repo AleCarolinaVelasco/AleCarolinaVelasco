@@ -1,16 +1,20 @@
-## Hi there 👋
+# ¡Hola! Soy Alejandra Velasco 👋
 
-<!--
-**AleCarolinaVelasco/AleCarolinaVelasco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 Estudiante de Desarrollo de Software
+Actualmente estudio en el **Instituto Tecnológico Superior San Antonio (TESA)**. Me apasiona el desarrollo de software, el control de versiones y aprender nuevas tecnologías para crear soluciones innovadoras.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tecnologías y Herramientas
+- Git & GitHub (Nivel: Estudiante)
+- HTML / CSS / JavaScript (Básico)
+- Python (Básico)
+
+---
+
+### 📫 Contacto
+- **Ubicación:** Quito, Ecuador
+- **Institución:** TESA
+
+---
+*"El código es poesía que se ejecuta en una máquina."*

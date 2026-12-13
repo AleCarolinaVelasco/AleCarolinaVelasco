@@ -16,5 +16,3 @@ Actualmente estudio en el **Instituto Tecnológico Superior San Antonio (TESA)**
 - **Ubicación:** Ambato, Ecuador
 - **Institución:** TESA
 
----
-*"El código es poesía que se ejecuta en una máquina."*
